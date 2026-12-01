@@ -129,7 +129,7 @@ single_version_override(
     version = "0.68.2-score",
 )
 
-bazel_dep(name = "score_crates", version = "0.0.10")
+bazel_dep(name = "score_crates", version = "0.0.15")
 
 bazel_dep(name = "score_toolchains_rust", version = "0.10.1", dev_dependency = True)
 
@@ -190,10 +190,10 @@ crate.from_specs(
 use_repo(crate, "score_crate_index")
 
 # C/C++ rules for Bazel
-bazel_dep(name = "rules_cc", version = "0.2.18")
+bazel_dep(name = "rules_cc", version = "0.2.25")
 
 # functional deps
-bazel_dep(name = "score_baselibs", version = "0.2.9")
+bazel_dep(name = "score_baselibs", version = "0.2.21")
 
 # NOTE: score_baselibs has flatbuffers@25.12.19 as a non-dev dependency and that one
 # transitively pulls grpc -> googleapis -> grpc-java@1.66.0 into all consumers.
